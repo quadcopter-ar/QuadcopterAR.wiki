@@ -9,7 +9,7 @@ Turn on the drone and the controller
 ~/cv_camera.sh
 ```
 
-Then ask Ming
+Then ask Min
 
 ## External Localization
 
