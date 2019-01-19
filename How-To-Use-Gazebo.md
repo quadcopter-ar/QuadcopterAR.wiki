@@ -57,3 +57,11 @@ rosrun ardupilot_gazebo unity_comm.py
 Wait till it says pose is subscribed.
 
 (In case of restarting the script, please close terminal and wait for at least 3 min before restarting)
+
+## Stream Rate
+
+To reduce blinking effects in game, you can increase stream rate for a while by using the following command
+
+```sh
+rosrun mavros mavsys rate --all 30
+```
