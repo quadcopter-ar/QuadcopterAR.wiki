@@ -58,9 +58,21 @@ Wait till it says pose is subscribed.
 
 (In case of restarting the script, please close terminal and wait for at least 3 min before restarting)
 
+### Unity Controller Integrated
+
+If using unity, DO NOT use local controller and mavteleop.
+
+Waypoint Pose can be obtained by calling `GetWayPointPosition()` and `GetWayPointOrientation()` two functions.
+
+Or you can use variable `wp_pos` and `wp_ori` to get the values when `UseROS` is checked in config.
+
+
+
 ## Stream Rate
 
-To reduce blinking effects in game, you can increase stream rate for a while by using the following command
+Stream rate has been increased in `unity_comm.py` to 15 Hz.
+
+To further reduce blinking effects in game, you can increase stream rate for a while by using the following command
 
 ```sh
 rosrun mavros mavsys rate --all 30
