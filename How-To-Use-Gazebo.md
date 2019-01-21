@@ -58,7 +58,7 @@ Wait till it says pose is subscribed.
 
 (In case of restarting the script, please close terminal and wait for at least 3 min before restarting)
 
-### Unity Controller Integrated
+### Integrated Oculus Rift Joystick Control
 
 If using unity, DO NOT use local controller and mavteleop.
 
