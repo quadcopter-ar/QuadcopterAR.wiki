@@ -62,6 +62,8 @@ Wait till it says pose is subscribed.
 
 If using unity, DO NOT use local controller and mavteleop.
 
+#### About Waypoint (for collision detection development)
+
 Waypoint Pose can be obtained by calling `GetWayPointPosition()` and `GetWayPointOrientation()` two functions.
 
 Or you can use variable `wp_pos` and `wp_ori` to get the values when `UseROS` is checked in config.
