@@ -15,15 +15,19 @@ Then ask Min
 
 ### Initialization
 
+```
+source ~/catkin_ws/devel_isolated/setup.bash
+```
+
+
 Run apm.launch to connect to the drone via ROS
 
 ```
-roslaunch mavros apm.launch
+roslaunch mavros solo_apm.launch
 ```
 
 Then run mocap.launch to feed SLAM result to drone
 
 ```
-roslaunch 
+roslaunch mavros mavros_fakemocap.launch
 ```
-
