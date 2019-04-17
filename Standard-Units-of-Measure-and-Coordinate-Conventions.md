@@ -28,8 +28,10 @@
 ## Rotation Representation
 ### Quaternion
 ### Rotation Matrix
-|Rotation|Axe in Unity|Axe in ROS|
-|---|---|---|
-|roll||X|
-|pitch||Y|
-|yaw||Z|
+|Rotation|Axe in Unity|Axe in Gazebo ROS|Axe in Solo|
+|---|---|---|---|
+|roll|Z|X||
+|pitch|X|Y||
+|yaw|-Y|Z||
+
+PS: ROS has clockwise rotation and Unity has anticlockwise rotation. (conversion already done in table)
