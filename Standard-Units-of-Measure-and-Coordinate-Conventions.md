@@ -13,11 +13,18 @@
 
 # Coordinate Frame Conventions
 ## Axis Orientation
+### Geographic location
 |Axe|Unity|ROS|
 |---|---|---|
 |x|east|east|
 |y|up|north|
 |z|north|up|
+### In relation to a body
+|Axe|Unity|ROS|
+|---|---|---|
+|x||forward|
+|y||left|
+|z||up|
 ## Rotation Representation
 ### Quaternion
 ### Rotation Matrix
