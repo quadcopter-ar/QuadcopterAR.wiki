@@ -31,5 +31,7 @@ Make sure the following ROS packages are installed
 3. Ping 192.168.0.20 to check the connection
 4. Run `roslaunch ardupilot_gazebo vrpn_mocap.launch`
 5. Check if the controller shows the drone is ready to takeoff
-6. Run `rosrun ardupilot_gazebo demo_solo_control.py`
-7. See if the drone complete the flight test safely
+
+### Pretest
+1. Run `rosrun ardupilot_gazebo demo_solo_control.py`
+2. See if the drone complete the flight test safely
