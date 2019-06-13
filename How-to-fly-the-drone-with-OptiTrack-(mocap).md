@@ -34,4 +34,4 @@ Make sure the following ROS packages are installed
 
 ### Pretest
 1. Run `rosrun ardupilot_gazebo demo_solo_control.py`
-2. See if the drone complete the flight test safely
+2. See if the drone completes the flight test safely
